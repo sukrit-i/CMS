@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.next/
+.turbo/
+.webpilot-data/
+*.db
+*.sqlite
+.env
+.env.local
+coverage/
+*.tsbuildinfo
+.DS_Store
+*.md
+TinaCMS/
+tinacms/

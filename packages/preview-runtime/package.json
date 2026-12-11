@@ -1,0 +1,28 @@
+{
+  "name": "@webpilot/preview-runtime",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "lint": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@webpilot/wpr-schema": "workspace:*",
+    "http-proxy": "^1.18.1",
+    "magic-string": "^0.30.17"
+  },
+  "devDependencies": {
+    "@types/http-proxy": "^1.17.17",
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}

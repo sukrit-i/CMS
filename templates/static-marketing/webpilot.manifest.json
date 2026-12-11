@@ -1,0 +1,11 @@
+{
+  "templateId": "static-marketing",
+  "framework": "static-html",
+  "frontendDir": ".",
+  "editableHints": [
+    { "tagName": "h1", "purpose": "hero.title" },
+    { "tagName": "p", "purpose": "hero.subtitle" },
+    { "tagName": "img", "purpose": "brand.logo" }
+  ],
+  "description": "Predesigned marketing starter. Open in WebPilot Studio after copying into a GitHub repo — analysis builds the WPR automatically."
+}
